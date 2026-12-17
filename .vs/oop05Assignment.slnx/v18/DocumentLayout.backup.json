@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|c:\\users\\bdalt\\onedrive\\desktop\\route\\solutions\\oop\\oop05assignment\\oop05assignment\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|solutionrelative:oop05assignment\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|c:\\users\\bdalt\\onedrive\\desktop\\route\\solutions\\oop\\oop05assignment\\oop05assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|solutionrelative:oop05assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|c:\\users\\bdalt\\onedrive\\desktop\\route\\solutions\\oop\\oop05assignment\\oop05assignment\\deliveryutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|solutionrelative:oop05assignment\\deliveryutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|c:\\users\\bdalt\\onedrive\\desktop\\route\\solutions\\oop\\oop05assignment\\oop05assignment\\shipment.partial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|solutionrelative:oop05assignment\\shipment.partial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|c:\\users\\bdalt\\onedrive\\desktop\\route\\solutions\\oop\\oop05assignment\\oop05assignment\\shipment.tracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|solutionrelative:oop05assignment\\shipment.tracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|c:\\users\\bdalt\\onedrive\\desktop\\route\\solutions\\oop\\oop05assignment\\oop05assignment\\shipmentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|solutionrelative:oop05assignment\\shipmentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|c:\\users\\bdalt\\onedrive\\desktop\\route\\solutions\\oop\\oop05assignment\\oop05assignment\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A9667DB-97F2-4A21-9759-DB7ABD4F4FE5}|oop05Assignment\\oop05Assignment.csproj|solutionrelative:oop05assignment\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "oop05Assignment\\DeliveryAddress.cs",
+              "ToolTip": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\DeliveryAddress.cs",
+              "RelativeToolTip": "oop05Assignment\\DeliveryAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:19:10.174Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShipmentExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\ShipmentExtensions.cs",
+              "RelativeDocumentMoniker": "oop05Assignment\\ShipmentExtensions.cs",
+              "ToolTip": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\ShipmentExtensions.cs",
+              "RelativeToolTip": "oop05Assignment\\ShipmentExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:16:05.331Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeliveryUtilities.cs",
+              "DocumentMoniker": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\DeliveryUtilities.cs",
+              "RelativeDocumentMoniker": "oop05Assignment\\DeliveryUtilities.cs",
+              "ToolTip": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\DeliveryUtilities.cs",
+              "RelativeToolTip": "oop05Assignment\\DeliveryUtilities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:14:47.245Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Shipment.Partial.cs",
+              "DocumentMoniker": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\Shipment.Partial.cs",
+              "RelativeDocumentMoniker": "oop05Assignment\\Shipment.Partial.cs",
+              "ToolTip": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\Shipment.Partial.cs",
+              "RelativeToolTip": "oop05Assignment\\Shipment.Partial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:13:32.204Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Shipment.Tracking.cs",
+              "DocumentMoniker": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\Shipment.Tracking.cs",
+              "RelativeDocumentMoniker": "oop05Assignment\\Shipment.Tracking.cs",
+              "ToolTip": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\Shipment.Tracking.cs",
+              "RelativeToolTip": "oop05Assignment\\Shipment.Tracking.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:12:01.752Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\Shipment.cs",
+              "RelativeDocumentMoniker": "oop05Assignment\\Shipment.cs",
+              "ToolTip": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\Shipment.cs",
+              "RelativeToolTip": "oop05Assignment\\Shipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:09:27.764Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\Program.cs",
+              "RelativeDocumentMoniker": "oop05Assignment\\Program.cs",
+              "ToolTip": "C:\\Users\\bdalt\\OneDrive\\Desktop\\Route\\solutions\\oop\\oop05Assignment\\oop05Assignment\\Program.cs",
+              "RelativeToolTip": "oop05Assignment\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:06:34.341Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

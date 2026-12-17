@@ -1,0 +1,16 @@
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\bin\Debug\net10.0\oop05Assignment.exe
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\bin\Debug\net10.0\oop05Assignment.deps.json
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\bin\Debug\net10.0\oop05Assignment.runtimeconfig.json
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\bin\Debug\net10.0\oop05Assignment.runtimeconfig.dev.json
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\bin\Debug\net10.0\oop05Assignment.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\bin\Debug\net10.0\oop05Assignment.pdb
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\obj\Debug\net10.0\oop05Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\obj\Debug\net10.0\oop05Assignment.AssemblyInfoInputs.cache
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\obj\Debug\net10.0\oop05Assignment.AssemblyInfo.cs
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\obj\Debug\net10.0\oop05Assignment.csproj.CoreCompileInputs.cache
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\obj\Debug\net10.0\oop05Assignment.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\obj\Debug\net10.0\refint\oop05Assignment.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\obj\Debug\net10.0\oop05Assignment.pdb
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\obj\Debug\net10.0\oop05Assignment.genruntimeconfig.cache
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\obj\Debug\net10.0\ref\oop05Assignment.dll
+C:\Users\bdalt\OneDrive\Desktop\Route\solutions\oop\oop05Assignment\oop05Assignment\obj\Debug\net10.0\oop05Ass.B0931162.Up2Date
